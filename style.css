@@ -1,0 +1,764 @@
+:root {
+  --bg-color: #d6ede6;
+  --grey: #a1b2c8;
+  --txt-color-1: #d8eaff;
+  --txt-color-2: #354b45;
+  --button-color: #354b45;
+}
+
+* {
+  margin: 0;
+  font-family: sans-serif;
+}
+/* header css start here */
+header {
+  display: flex;
+  margin-bottom: 0px;
+  padding: 20px 45px 20px 34px;
+  justify-content: space-between;
+  background-color: var(--bg-color);
+}
+
+header .logo {
+  margin-top: -5px;
+}
+
+header .nav-bars {
+  font-size: 19px;
+}
+
+header .nav-bars span {
+  padding: 7px 20px 7px 20px;
+}
+
+header .nav-bars span:hover {
+  color: var(--txt-color-1);
+  background-color: #354b45;
+}
+
+header .sign-up-in {
+  font-size: 19px;
+}
+
+header .sign-up-in span:nth-of-type(1) {
+  --button-br: 5px;
+  margin-right: 18px;
+  color: var(--txt-color-2);
+  padding: 7px 20px 7px 20px;
+  background-color: #f5f7fa;
+  border-radius: var(--button-br);
+}
+
+header .sign-up-in span:hover:nth-of-type(1){
+  color: var(--txt-color-1);
+  background-color: var(--button-color);
+}
+header .sign-up-in span:nth-of-type(2) {
+  border-radius: 9px;
+  color: var(--txt-color-1);
+  padding: 7px 20px 7px 20px;
+  background-color: var(--button-color);
+}
+
+header .sign-up-in span:hover:nth-of-type(2){
+  color: var(--txt-color-2);
+  background-color: #f5f7fa;
+}
+
+@media (max-width:578px) {
+  header{
+    display: flex;
+    flex-direction: column;
+  }
+  
+  header .nav-bars{
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 16px;
+    flex-direction: column;
+    
+  }
+  header .nav-bars span{
+    padding: 3px 10px 3px 10px;
+  }
+  header .nav-bars span:hover{
+    border-radius: 5px;
+  }
+}
+/* header css ends here */
+
+/* main css start here */
+main .carousel-items {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  gap: 23px;
+}
+
+@media (max-width:578px) {
+  .slide-show{
+    display: flex;
+     padding: 40px 80px 60px 100px;
+    flex-direction: column;
+  }
+
+}
+
+main .carousel button {
+  z-index: -1;
+  width: 12px;
+  height: 12px;
+  border: none;
+  background-color: #b0f3b279;
+  border-radius: 20px;
+}
+
+main .carousel button:hover:nth-of-type(1),
+main .carousel button:hover:nth-of-type(2),
+main .carousel button:hover:nth-of-type(3){
+  background-color: #4aae4e;
+}
+
+main .carousel button:nth-of-type(1){
+  margin-left: 50%;
+}
+
+main .carousel-items{
+  margin-bottom: -23px;
+}
+
+main .carousel-items .slide-show {
+  min-width: 87%;
+  display: none;
+  justify-content: space-between;
+  padding: 60px 100px 60px 90px;
+  background-color: var(--grey);
+}
+
+main .carousel-items .slide-show.active {
+  display: flex;
+}
+
+main .slide-show-content {
+  margin-right: 0px;
+  margin-top: 23px;
+}
+
+main .slide-show-content h1 {
+  font-size: 37px;
+  color: var(--txt-color-2);
+  margin-bottom: 8px;
+}
+
+main .slide-show-content h1 strong {
+  color: var(--txt-color-1);
+}
+
+main .slide-show-content p {
+  margin-bottom: 35px;
+}
+
+.slide-show .slide-show-content a {
+  border-radius: 5px;
+  margin-top: 25px;
+  text-decoration: none;
+  color: var(--txt-color-1);
+  padding: 11px 20px 11px 20px;
+  background-color: var(--button-color);
+}
+.slide-show .slide-show-content a:hover{
+  color: green;
+}
+
+.slide-show-img img{
+  margin-top: 19px;
+}
+
+/* main slideshow container  css ends here */
+
+/* client container  css start here */
+.client-container {
+  text-align: center;
+  margin-top: 30px;
+  padding: 10px 15px 10px 15px;
+  background-color: var(--bg-color);
+}
+
+@media (max-width: 578px) {
+  .client-container{
+    font-size: auto;
+    padding: auto auto auto auto;
+  }
+  .client-icons{
+    animation: none;
+  }
+  
+}
+
+.client-container p {
+  margin-top: 0px;
+  font-size: 19px;
+  color: var(--txt-color-2);
+  
+}
+
+.client-icons{
+  width: 100%;
+  overflow: hidden;
+  animation: spin 10s infinite linear; 
+}
+
+.client-icons:hover{
+  animation: none;
+}
+
+.client-container a img {
+  margin-top: 10px;
+  font-size: 19px;
+  color: var(--button-color);
+  padding: 0px 45px 0px 45px;
+}
+
+/* client container animation css start here */
+@keyframes spin {
+  from{translate: 0;}
+  to{translate: -20%;}
+}
+/* client container animation css ends here */
+/* our client container css ends here */
+
+/* our brand css start here */
+.our-brand{
+  margin-top: 30px;
+}
+
+.our-brand .brand-detail{
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.brand-detail p{
+  margin-top: 10px;
+}
+
+.brand-items,.mariot{
+  display: flex;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.mariot{
+  margin-left: 3px;
+  margin-top: -15.5px;
+}
+
+@media (max-width:578px) {
+  body{
+    width: 100%;
+  }
+  .brand-items{
+    gap:20px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .brand-items div{
+    padding: 0px;
+  }
+  .mariot{
+    gap: 20px;
+    display: flex;
+    margin-left: 62.5px;
+    flex-direction: column;
+}
+
+}
+
+.brand-items div,.mariot div{
+  padding: 15px 15px 0px 15px ;
+}
+
+.brand-items div img,.mariot div img{
+  margin-bottom: 10px;
+}
+
+.brand-items div p,.mariot div p{
+  margin-top: 14px;
+  margin-bottom: 0px;
+}
+
+.membership,.mariot .national,.mariot .clubs{
+  width: 230px;
+  height: 240px;
+  border-radius: 6px;
+  margin-right: 25px;
+  color: var(--txt-color-1);
+  background-color: var(--button-color);
+}
+
+.membership{
+  margin-left: 150px;
+}
+
+.membership:hover,.national:hover,.clubs:hover{
+  transform: scale(1.1,1.1);
+}
+
+.national{
+  margin-left: 73px;
+}
+
+.clubs{
+  margin-left: 73px;
+}
+/* our brand css ends here */
+
+/* exeperience & design css start here */
+.experiences,.design{
+  display: flex;
+  padding: 10px 150px 10px 150px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+@media (max-width: 578px) {
+  .experiences,.design{
+    display: flex;
+    padding: 10px 70px 10px 70px;
+    flex-direction: column;
+  }
+  .experiences-content,.design-content{
+  margin-left: 10px;
+}
+}
+.experiences{
+  background-color: var(--bg-color);
+}
+
+.experiences-content,.design-content{
+  margin-left: 25px;
+}
+
+.experiences .experiences-content,
+.design .design-content{
+  margin-top: 100px;
+}
+
+.experiences-content h1,.design-content h1,
+.experiences-content p,.design-content p{
+  margin-bottom: 22px;
+}
+
+.experiences-content button,.design-content button{
+  padding: 12px;
+  border: none;
+  font-size: 14px;
+  border-radius: 5px;
+  color: var(--txt-color-1);
+  background-color: var(--button-color);
+}
+
+.experiences-content button a,.design-content button a{
+  text-decoration: none;
+  color: var(--txt-color-1);
+}
+
+.experiences-content button a:hover,.design-content button a:hover{
+  color: green;
+}
+
+.experiences-content button:hover,.design-content button:hover{
+  transform: scale(1.1,1.1);
+}
+/* exeperience & design css ends here */
+
+/* static css start here */
+.static{
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 120px 50px 120px;
+  color: var(--txt-color-2);
+  background-color: var(--grey);
+}
+
+@media (max-width: 578px) {
+  .static{
+    display: flex;
+    padding: 0px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .static-icon{
+    margin-bottom: 30px;
+    margin-top: 20px;
+  }
+}
+
+.static .static-icon{
+  margin-left: 60px;
+  display: flex;
+}
+
+.outer{
+  display: flex;
+  flex-direction: column;
+}
+
+.static-members,.static-clubs{
+  margin-bottom: 30px;
+}
+
+.outer .static-clubs,.static-members,.static-payments,.static-booking{
+  display: flex;
+}
+
+.inner{
+  margin-left: 15px;
+}
+
+.static .static-icon div{
+  width: 200px;
+}
+
+.static .static-content h1 strong{
+  color: var(--txt-color-1);
+}
+
+.static .static-content h1 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: var(--txt-color-2);
+}
+/* static css ends here */
+
+/* testmonials css start here */
+.testmonials{
+  color: var(--txt-color-2);
+  display: flex;
+  padding: 30px 30px 30px 80px;
+  justify-content: space-between;
+  background-color: var(--bg-color);
+}
+
+@media (max-width: 578px) {
+  .testmonials{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0px 10px 0px;
+  }
+  .testmonial-img{
+    margin-left: 60px;
+  }
+  .testmonial-content{
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .wran{
+    flex-direction: column;
+  }
+  .testmonials-logos{
+    display: flex;
+  }
+}
+
+.testmonial-img{
+  margin-left: 23px;
+}
+
+.testmonial-img img{
+  height: 250px;
+  width: 250px;
+  border-radius: 12px;
+}
+
+.testmonial-content{
+  margin-left: 80px;
+  margin-right: 100px;
+}
+
+.testmonial-content p,h4{
+  margin-bottom: 13px;
+}
+
+.testmonial-content h4{
+  color: #82B5A7;
+}
+
+.testmonial-content a{
+  color: #82B5A7;
+  margin-top: 17px;
+  margin-left: 7px;
+  text-decoration: none;
+}
+
+.testmonial-content a:hover{
+  color: var(--txt-color-2);
+}
+
+.testmonial-content .wran{
+  display: flex;
+}
+
+.testmonial-content span img{
+  padding: 5px;
+  border-radius: 5px;
+  margin-left: 10px;
+  background-color: #F5F7FA;
+}
+/* testmonial css ends here */
+
+/* services style start here */
+.services{
+  color: var(--txt-color-2);
+  text-align: center;
+  align-items: center;
+  margin-top: 30px;
+  margin-bottom: 60px;
+  padding-right: 100px;
+  padding-left: 100px;
+}
+
+@media (max-width:578px) {
+  .services{
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+  .service-item{
+    display: flex;
+    flex-direction: row;
+  }
+  .service-img-container{
+    gap: 20px;
+    display: flex;
+    margin-bottom: 0px;
+    flex-direction: column;
+  }
+  .item-content{
+  display: flex;
+  flex-direction: column;
+}
+.item-content .item-content-inner:nth-of-type(1){
+  height: 219px;
+  width: 200px;
+  margin-top: 0px;
+  margin-right: 0px;
+}
+.item-content-inner:nth-of-type(2) {
+  height:  219px;
+  width: 200px;
+  margin-top: -199.5px;
+  margin-left: 20px;
+  margin-right: 0px;
+}
+
+.item-content-inner:nth-of-type(3) {
+  height:  219px;
+  width: 200px;
+  margin-top: -199.5px;
+  margin-left: 20px;
+  margin-right: 0px;
+}
+.item-content-inner p{
+  margin-top: 60px;
+}
+
+}
+
+.service-img-container{
+  display: flex;
+  justify-content: space-between;
+}
+
+.service-item{
+  margin-top: 15px;
+}
+
+.services-content h2{
+  margin-bottom: 9px;
+}
+
+.item-img{
+  z-index: -1;
+}
+
+.item-img img{
+  width: 300px;
+  height: 250px;
+  border-radius: 9px;
+}
+
+.item-content{
+  display: flex;
+  justify-content: space-between;
+}
+
+.item-content .item-content-inner:nth-of-type(1){
+  margin-left: 19px;
+}
+
+.item-content .item-content-inner:nth-of-type(3){
+  margin-right: 19px;
+}
+
+.item-content-inner{
+  width: 230px;
+  height: 100px;
+  margin-top: -80px;
+  padding: 15px;
+  font-weight: bold;
+  box-shadow: 0px 3px 5px rgb(213, 227, 242);
+  font-family: sans-serif;
+  border-radius: 9px;
+  background-color: #F5F7FA;
+}
+
+.item-content-inner p{
+  margin-bottom: 18px;
+}
+
+.item-content-inner a{
+  color: #4aae4e;
+  text-decoration: none;
+}
+
+.item-content-inner a:hover{
+  color: var(--txt-color-2);
+}
+/* services style ends here */
+
+/* get demo style start here */
+.get-demo{
+  padding-top: 20px;
+  text-align: center;
+  padding-bottom: 20px;
+  background-color: var(--bg-color);
+}
+
+.get-demo h1{
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+/* buttons css with hover effect */
+.get-demo button{
+  border: none;
+  border-radius: 4px;
+  color: var(--txt-color-1);
+  padding: 12px 25px 12px 25px;
+  background-color: var(--button-color);
+}
+
+.get-demo button:hover{
+  transform: scale(1.1,1.1);
+}
+
+.get-demo button a{
+  color: inherit;
+  text-decoration: none;
+}
+
+.get-demo button a:hover{
+  color: green;
+}
+/* get demo style ends here */
+
+/* footer style start here */
+footer{
+  --footer-bg: #263238;
+  display: flex;
+  padding: 35px 100px 45px 100px;
+  justify-content: space-between;
+  background-color: var(--footer-bg);
+}
+
+@media (max-width:578px) {
+  footer{
+    font-size: auto;
+    padding: 10px 30px 10px 30px;
+    flex-direction: column;
+  }
+  
+  .social-media-logo,.company,.support{
+    display: flex;
+    flex-direction: row;
+  }
+  .company{
+    margin-top: 20px;
+  }
+  .company h3,.support h3{
+    margin-right: 10px;
+  }
+}
+
+footer a{
+  color: #E1E4E7;
+  text-decoration: none;
+}
+footer a:hover{
+  color: green;
+}
+
+.copyright-logo{
+ display: flex;
+ flex-direction: row;
+ margin-bottom: 20px;
+}
+
+.copyright{
+   color: #E1E4E7;
+}
+
+.copyright-logo img{
+  margin-top: 0px;
+  margin-bottom: 5px;
+  margin-right: 5px
+}
+
+.copyright p:nth-of-type(1),.copyright p:nth-of-type(2){
+  margin-bottom: 9px;
+}
+
+.copyright p:nth-of-type(3){
+  margin-bottom: 30px;
+}
+
+.social-media-logo a img{
+  height: 25px;
+  width: 25px;
+  margin-right: 15px;
+  border-radius: 50%;
+  padding:9px 9px 9px 9px;
+  background-color: #82B5A7;
+}
+
+.sendmail img{
+  height: 25px;
+  width: 25px;
+  margin-left: -40px;
+}
+
+.social-media-logo a img:hover{
+  transform: scale(1.3,1.3);
+}
+
+.company h3,.support h3,.sendmail h3{
+   color: #E1E4E7;
+  margin-bottom: 20px;
+}
+
+.company p,.support p{
+ margin-bottom: 10px;
+}
+
+.sendmail input{
+  border: none;
+  height: 30px;
+  border-radius: 3px;
+  color: #B3B7BC;
+  padding: 6px 20px 6px 3px;
+  background-color: #515B60;
+  z-index: -1;
+}
+/* footer style ends here */
